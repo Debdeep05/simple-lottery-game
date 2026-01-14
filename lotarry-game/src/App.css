@@ -1,10 +1,10 @@
-/* Reset */
+
 * {
   box-sizing: border-box;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* Page background */
+
 body {
   margin: 0;
   min-height: 100vh;
@@ -14,7 +14,7 @@ body {
   align-items: center;
 }
 
-/* Game card */
+
 .lottery-container {
   background: #ffffff;
   padding: 2rem 2.5rem;
@@ -24,13 +24,13 @@ body {
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
 }
 
-/* Title */
+
 .lottery-container h2 {
   margin-bottom: 1rem;
   color: #333;
 }
 
-/* Ticket numbers */
+
 .ticket {
   display: flex;
   justify-content: center;
@@ -51,14 +51,14 @@ body {
   justify-content: center;
 }
 
-/* Info text */
+
 .lottery-container h4 {
   font-size: 0.9rem;
-  color: #555;
+  color: #121111;
   margin-bottom: 1.2rem;
 }
 
-/* Button */
+
 .lottery-container button {
   background: #4c51bf;
   color: #fff;
@@ -75,7 +75,7 @@ body {
   transform: translateY(-2px);
 }
 
-/* Winning message */
+
 .win-message {
   margin-top: 1rem;
   font-size: 1.2rem;
